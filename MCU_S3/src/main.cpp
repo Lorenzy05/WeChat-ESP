@@ -13,7 +13,7 @@
  *   TEST  -> back to the chat screen (from the keypad)
  *   PLAY  -> publish the message, return to the chat screen and stay there
  *
- * Payload: {"msg":"Zheng Xi: <text>"}
+ * Payload: {"msg":"HomeBuddy: <text>"}
  *
  * T9 input (IR remote):
  *   digit 2-9        start a letter group, e.g. 2 -> A B C
@@ -66,7 +66,7 @@ static const char* const CH_TOPICS[CH_COUNT] = {
     TOPIC_GROUP, TOPIC_PRIVATE_YI, TOPIC_PRIVATE_RONG
 };
 static const char* const CH_TITLES[CH_COUNT] = {
-    "陈家一家亲", "ZhengYi", "ZhengRong"
+    "家庭群聊", "ZhengYi", "ZhengRong"
 };
 static const char* const CH_TO[CH_COUNT] = {
     "FAMILY", "ZhengYi", "ZhengRong"

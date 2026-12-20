@@ -25,12 +25,12 @@
 [收到] -> [i2c] 1 device(s) found
 [收到] -> [oled] SSD1306 ready at 0x3C
 [收到] -> [store] ready: 4 records, 0 pending, next id 5
-[收到] -> [wifi] connecting to "KPN5950B6" ...
-[收到] -> [wifi] connected, IP=192.168.2.17 RSSI=-53 dBm
-[收到] -> [mqtt] broker broker.emqx.io:1883 topic "zheng_family_chat/all"
-[收到] -> [mqtt] connecting as hb-ZhengXi-C114 ...
+[收到] -> [wifi] connecting to "<wifi-ssid>" ...
+[收到] -> [wifi] connected, IP=192.168.1.100 RSSI=-53 dBm
+[收到] -> [mqtt] broker broker.emqx.io:1883 topic "homebuddy/demo/all"
+[收到] -> [mqtt] connecting as hb-HomeBuddy-C114 ...
 [收到] -> [mqtt] connected
-[收到] -> [mqtt] subscribed "zheng_family_chat/all"
+[收到] -> [mqtt] subscribed "homebuddy/demo/all"
 [收到] -> [ui] chat ready
 [收到] -> TEST : open the keypad (again = back to chat)
 [收到] -> 2-9  : start letter group (1 = symbols)
@@ -80,13 +80,13 @@
 [收到] -> [ir] POWER (0xBA45FF00)
 [收到] -> [tft] screen blanked (backlight stays on)
 [收到] -> [power] low-power mode (SPI off, OLED compact)
-[收到] -> [mqtt] rx now esp32-s3 sleeped so i send hh
+[收到] -> [mqtt] rx <message>
 [收到] -> [store] +id=5 in
 [收到] -> [sleep] message stored, unread=1
-[收到] -> [mqtt] rx now esp32-s3 sleeped so i send hh
+[收到] -> [mqtt] rx <message>
 [收到] -> [store] +id=6 in
 [收到] -> [sleep] message stored, unread=2
-[收到] -> [mqtt] rx now esp32-s3 sleeped so i send hh
+[收到] -> [mqtt] rx <message>
 [收到] -> [store] +id=7 in
 [收到] -> [sleep] message stored, unread=3
 发送 -> ^A

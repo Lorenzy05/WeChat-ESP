@@ -13,13 +13,11 @@ MCU_S3/temporary/
 
 # ---- FamilyDeck scratch, vendor and export files ----
 FamilyDeck/temporary/*
-!FamilyDeck/temporary/final_top.png
-!FamilyDeck/temporary/final_bottom.png
-!FamilyDeck/temporary/final_iso_top.png
-!FamilyDeck/temporary/final_iso_bottom.png
 FamilyDeck/gen4-ESP32_datasheet.pdf
 FamilyDeck/FamilyDeck.step
 FamilyDeck/FamilyDeck_Gerber_v1.0.zip
 
 # ---- AI working notes ----
 .ai-memory/
+.writing/
+.tmp/

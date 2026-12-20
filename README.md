@@ -1,6 +1,10 @@
 # 暖家 FamilyDeck
 
-基于 ESP32-S3 的家庭群聊桌面终端。2.8 寸 SPI 屏显示聊天气泡，0.96 寸 OLED 显示网络与电量状态，红外遥控器负责 T9 文字输入，消息通过 MQTT 在家庭成员之间收发；配套的 2 层载板把屏幕、开发板、红外、蜂鸣器和电源接口全部做成 2.54 mm 排母直插。
+一套给家庭用的桌面聊天终端：ESP32-S3 + 2.8 寸 SPI 屏 + 红外遥控 T9 输入，消息通过 MQTT 在家庭成员之间收发；配套 Android App 让家人随时在手机上加入同一个家庭群聊。硬件是一块 2 层 KiCad 载板，屏幕、开发板、红外、蜂鸣器和电源接口全部做成 2.54 mm 排母直插。
+
+<p align="center">
+  <img src="docs/images/pcb-iso-top.png" width="760" alt="FamilyDeck v1.1 等轴测渲染">
+</p>
 
 | | |
 |---|---|
@@ -12,11 +16,20 @@
 | 电源 | 4S 18650 → 5 V 降压 → 5Vin，INA3221 监测 |
 | 底板 | FamilyDeck v1.1，60 × 126 mm，2 层，全排母直插 |
 
-![FamilyDeck v1.1 正面](FamilyDeck/temporary/final_top.png)
+## 界面预览
+
+| Android · 家庭群聊 | Android · 与终端私聊 |
+|---|---|
+| <img src="docs/images/app-group.png" width="340" alt="家庭群聊"> | <img src="docs/images/app-private.png" width="340" alt="与终端私聊"> |
+
+| 底板正面 | 底板背面 |
+|---|---|
+| <img src="docs/images/pcb-top.png" width="360" alt="FamilyDeck 正面"> | <img src="docs/images/pcb-bottom.png" width="360" alt="FamilyDeck 背面"> |
 
 ## 功能
 
 - **三个频道**：家庭群聊和两个一对一私聊，MENU 键循环切换，频道标题与未读数分别显示在两块屏上。
+- **手机 App 同步**：Android 端与固件共用同一套 topic 和消息格式，手机发的消息直接出现在终端屏幕上，反之亦然。
 - **离线消息**：发送失败的消息写入 LittleFS（最多 64 条），MQTT 恢复后按顺序补发，界面标记「已排队」。
 - **T9 输入**：红外数字键 2–9 选字母组，1–4 选字母，0 空格，1 打符号，C 清空，BACKSPACE 退格，PLAY 发送。
 - **状态副屏**：WiFi 信号格、MQTT 在线状态、电池百分比、未读信封。
@@ -44,18 +57,21 @@
 ## 仓库结构
 
 ```
-HomeBuddy/
+WeChat-ESP/
 ├─ MCU_S3/                  ESP32-S3 固件（PlatformIO + Arduino）
 │  ├─ src/                  应用源码
 │  ├─ test/                 各模块硬件自检程序
 │  ├─ tools/                中文字库生成脚本
-│  └─ Test Results/         实测串口日志
+│  └─ Test Results/         实测串口日志（已脱敏）
+├─ Android/                 Android 手机 App（Kotlin + Gradle）
+│  └─ app/src/main/java/com/example/pockettermchat/
 ├─ FamilyDeck/              KiCad 10 底板工程（v1.1）
 │  ├─ 3D Model/             模块 STEP 模型
 │  ├─ gerbers/              Gerber + Excellon 钻孔
 │  ├─ scripts/              建板、布线、铺铜、渲染脚本
 │  ├─ 零件图/               模块尺寸与引脚图
-│  └─ temporary/            正/背面与等轴测预览
+│  └─ temporary/            过程渲染（不入库）
+├─ docs/images/             README 使用的成品渲染图与 App 截图
 └─ Development_Documents/   项目说明与设计文档
 ```
 
@@ -74,7 +90,7 @@ HomeBuddy/
 | `IRremote_Control.*` | NEC 红外解码与按键映射 |
 | `button.*` | 4 路按键扫描与消抖 |
 
-## 构建与烧录
+## 构建与烧录（固件）
 
 需要 [PlatformIO Core](https://platformio.org/install/cli) 和一台能访问串口的电脑。
 
@@ -89,13 +105,38 @@ pio device monitor -b 115200              # 查看启动日志
 
 `secrets.h` 已被 `.gitignore` 排除，不会进入版本库。TFT_eSPI 的驱动、引脚和 SPI 频率固定在 `platformio.ini` 的 `build_flags` 里，不需要修改库文件。
 
+## 构建 App（Android）
+
+需要 JDK 17+、Android SDK 37。四个账号 flavor 各生成一个独立 APK：
+
+```bash
+cd Android
+cp local.properties.example local.properties   # 填 SDK 路径，按需填 MQTT 参数
+./gradlew assembleDebug                        # 或者只构建一个账号：assembleZhengyiDebug
+adb install -r app/build/outputs/apk/zhengyi/debug/app-zhengyi-debug.apk
+```
+
+Flavor 与账号对应关系：`zhengyi`（ZhengYi）、`zhengrong`（ZhengRong）、`xiangchen`（XiangChen）、`weichen`（WeiChen）。其中 ZhengYi / ZhengRong 额外拥有与客厅终端的私聊频道。
+
+MQTT 参数通过 `local.properties` → `BuildConfig` 注入，不写死在源码里；不配置时使用公共演示话题。详见 **[Android/README.md](Android/README.md)**。
+
+## MQTT 消息格式
+
 MQTT 负载格式为：
 
 ```json
-{"msg": "Zheng Xi: 到家了"}
+{"msg": "ZhengYi: 到家了"}
 ```
 
-同一组 topic 上的任何客户端（手机 App、脚本）按这个格式发布即可被终端接收。
+发送者前缀用 `: ` 分隔。同一组 topic 上的任何客户端（手机 App、脚本、终端）按这个格式发布即可互相收发。默认演示话题：
+
+| 用途 | topic |
+|---|---|
+| 家庭群聊 | `homebuddy/demo/all` |
+| 私聊（ZhengYi） | `homebuddy/demo/private-a` |
+| 私聊（ZhengRong） | `homebuddy/demo/private-b` |
+
+演示 broker 是公共的 `broker.emqx.io:1883`，任何人都能订阅，请勿发送隐私内容。自用时把固件 `secrets.h` 和 App `local.properties` 中的 broker / topic 改成自己的。
 
 ## 低电量启动
 
@@ -114,9 +155,9 @@ MQTT 负载格式为：
 ## 已知限制
 
 - 触摸功能未接入 MCU，仅把触摸引脚引到 J6。
-- 配套 Android App 不属于本仓库，手机端只需按上面的 JSON 格式收发 MQTT 即可。
 - 没有外壳的 3D 打印文件。
-- `FamilyDeck/temporary/` 只保留 4 张最终预览图，过程渲染和厂商 datasheet 未入库。
+- App 不支持离线补发，公共 broker 不保留离线消息。
+- 未做端到端加密，敏感内容请改用自建 broker。
 
 ## 许可证
 

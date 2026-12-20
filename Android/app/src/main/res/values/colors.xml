@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="cream">#FBF6EF</color>
+    <color name="ink">#2E2924</color>
+    <color name="ink_soft">#95887B</color>
+    <color name="ink_muted">#6F6154</color>
+    <color name="orange">#E86A33</color>
+    <color name="orange_dark">#C95422</color>
+</resources>

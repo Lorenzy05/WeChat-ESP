@@ -7,7 +7,9 @@ ESP32-S3 家庭群聊终端的 2 层载板：所有模块通过 2.54mm 排母直
 - 顶层（F.Cu，丝印 "FamilyDeck v1.1" 正读）：TFT 与 OLED 排母
 - 底层（B.Cu，丝印文字为镜像）：ESP32 开发板、蜂鸣器、红外、电源、扩展排母
 
-预览图：`temporary/final_top.png`（正面）、`temporary/final_bottom.png`（背面镜像视图）、`temporary/final_iso_top.png` / `final_iso_bottom.png`（等轴测，已含 3D 模型）
+预览图：`../docs/images/pcb-top.png`（正面）、`../docs/images/pcb-bottom.png`（背面镜像视图）、`../docs/images/pcb-iso-top.png` / `pcb-iso-bottom.png`（等轴测，已含 3D 模型）
+
+![FamilyDeck 等轴测](../docs/images/pcb-iso-top.png)
 
 ## v1.1 相对 v1.0 的改动
 
@@ -184,7 +186,7 @@ J6 的 6–12 脚直接并联到开发板对应 GPIO；1–5 脚只是把 TFT �
 | `gerbers/` | v1.1 Gerber + Excellon 钻孔 + 钻孔图 |
 | `FamilyDeck_Gerber_v1.1.zip` | 打样直接上传的打包文件 |
 | `scripts/` | 生成脚本（build_board / route_board / add_zones / render_png） |
-| `temporary/final_top.png` / `final_bottom.png` | 正/背面预览渲染（含 3D 模型） |
+| `../docs/images/pcb-top.png` / `pcb-bottom.png` | 正/背面预览渲染（含 3D 模型） |
 
 ## 7. 3D 模型（在 KiCad 3D Viewer 中直观查看）
 

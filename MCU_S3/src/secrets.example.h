@@ -13,11 +13,12 @@
 #define MQTT_PORT        1883
 
 // One topic per channel. All family devices must use the same three topics.
-#define TOPIC_GROUP        "your_family_chat/all"
-#define TOPIC_PRIVATE_YI   "your_family_chat/yi"
-#define TOPIC_PRIVATE_RONG "your_family_chat/rong"
+// The Android app defaults to the same demo values (see Android/README.md).
+#define TOPIC_GROUP        "homebuddy/demo/all"
+#define TOPIC_PRIVATE_YI   "homebuddy/demo/private-a"
+#define TOPIC_PRIVATE_RONG "homebuddy/demo/private-b"
 
-#define MY_NAME          "YourName"        // MQTT client id prefix, must be unique
-#define MY_DISPLAY_NAME  "Your Name"       // prefix used inside the group
+#define MY_NAME          "HomeBuddy"       // MQTT client id prefix, must be unique
+#define MY_DISPLAY_NAME  "HomeBuddy"       // prefix used inside the group
 
 #endif  // SECRETS_H

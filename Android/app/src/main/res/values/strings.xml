@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">暖家</string>
+    <string name="group_title">陈家一家亲</string>
+    <string name="group_subtitle">5 位家人 · 客厅终端</string>
+    <string name="device_name">客厅终端</string>
+    <string name="device_meta_waiting">ESP32-S3 · 等待消息</string>
+    <string name="device_active">活跃</string>
+    <string name="device_idle">待机</string>
+    <string name="device_tag">设备</string>
+    <string name="input_hint">说点什么…</string>
+    <string name="empty_state">还没有消息\n在下面说句话，全家都会看到</string>
+    <string name="send">发送</string>
+    <string name="add">更多</string>
+    <string name="more">群组信息</string>
+    <string name="scroll_up">向上翻看更早消息</string>
+    <string name="scroll_down">向下翻看更新消息</string>
+    <string name="pending">待发送</string>
+</resources>
