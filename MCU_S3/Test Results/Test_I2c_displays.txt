@@ -1,0 +1,112 @@
+
+=== 可用串口 ===
+[1] COM8 - USB-Enhanced-SERIAL CH343 (COM8)
+
+选择 Pico 串口 (1-1) [默认 1]: 1
+正在连接 COM8...
+
+[系统] 监听线程已启动...
+[系统] 准备就绪。输入文字回车即可发送。输入 exit 退出。
+[收到] -> ESP-ROM:esp32s3-20210327
+[收到] -> Build:Mar 27 2021
+[收到] -> rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+[收到] -> SPIWP:0xee
+[收到] -> mode:DIO, clock div:1
+[收到] -> load:0x3fce3808,len:0x41c
+[收到] -> load:0x403c9700,len:0x9a8
+[收到] -> load:0x403cc700,len:0x28ac
+[收到] -> entry 0x403c98b8
+[收到] -> ========================================
+[收到] -> HomeBuddy - OLED status + T9 keypad
+[收到] -> ========================================
+[收到] -> [i2c] bus on SDA=15 SCL=16 @ 100000Hz
+[收到] -> [i2c] scanning 0x08..0x77 ...
+[收到] -> [i2c] device found at 0x3C
+[收到] -> [i2c] 1 device(s) found
+[收到] -> [oled] SSD1306 ready at 0x3C
+[收到] -> [ui] chat ready
+[收到] -> TEST : open the keypad (again = back to chat)
+[收到] -> 2-9  : start letter group (1 = symbols)
+[收到] -> 1-4  : pick letter inside the group
+[收到] -> 0    : space
+[收到] -> C    : clear all
+[收到] -> BKSP : cancel group / delete last letter
+[收到] -> PLAY : send and return to the chat screen
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0x49B0F626)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0x24AE7D4F)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0x24AE7D4E)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0xFC9C7B40)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0x83AC30CC)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0xFDAC0153)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] TEST (0xBB44FF00)
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] 4 (0xF708FF00)
+[收到] -> [t9] group 4 -> GHI
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'H' -> "H"
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] UNKNOWN (0x1410D337)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] 4 (0xF708FF00)
+[收到] -> [t9] group 4 -> GHI
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] committed 'I' -> "HI"
+[收到] -> [ir] UNKNOWN (0x25AE7EE0)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] PLAY (0xEA15FF00)
+[收到] -> [send] "HI"
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0x49B0F625)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0x45172BF9)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0xFCABFFBE)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0xFEAC02E4)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0x1D2F0E70)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] UNKNOWN (0

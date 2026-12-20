@@ -1,0 +1,275 @@
+
+=== 可用串口 ===
+[1] COM8 - USB-Enhanced-SERIAL CH343 (COM8)
+
+选择 Pico 串口 (1-1) [默认 1]: 1
+正在连接 COM8...
+
+[系统] 监听线程已启动...[系统] 准备就绪。输入文字回车即可发送。输入 exit 退出。
+
+[收到] -> [wifi] connected, IP=192.168.2.17 RSSI=-59 dBm
+[收到] -> [mqtt] broker broker.emqx.io:1883 topic "zheng_family_chat/all"
+[收到] -> [mqtt] connecting as hb-ZhengXi-C114 ...
+[收到] -> [mqtt] connected
+[收到] -> [mqtt] subscribed "zheng_family_chat/all"
+[收到] -> [ui] chat ready
+[收到] -> TEST : open the keypad (again = back to chat)
+[收到] -> 2-9  : start letter group (1 = symbols)
+[收到] -> 1-4  : pick letter inside the group
+[收到] -> 0    : space
+[收到] -> C    : clear all
+[收到] -> BKSP : cancel group / delete last letter
+[收到] -> PLAY : send and return to the chat screen
+[收到] -> [mqtt] rx Zheng Yi: Ik ben dombo hhh
+[收到] -> [ir] TEST (0xBB44FF00)
+[收到] -> [mqtt] rx Zheng Yi: hoor jij mij ?
+[收到] -> [ir] 9 (0xB54AFF00)
+[收到] -> [t9] group 9 -> WXYZ
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'W' -> "W"
+[收到] -> [mqtt] rx Zheng Yi: hoor jij mij hhh?
+[收到] -> [ir] BACKSPACE (0xBC43FF00)
+[收到] -> [back] deleted -> ""
+[收到] -> [ir] PLAY (0xEA15FF00)
+[收到] -> [send] ignored, buffer empty
+[收到] -> [ir] TEST (0xBB44FF00)
+[收到] -> [ir] TEST (0xBB44FF00)
+[收到] -> [ir] 9 (0xB54AFF00)
+[收到] -> [t9] group 9 -> WXYZ
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'W' -> "W"
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] group 2 -> ABC
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'A' -> "WA"
+[收到] -> [ir] 8 (0xAD52FF00)
+[收到] -> [t9] group 8 -> TUV
+[收到] -> [ir] 4 (0xF708FF00)
+[收到] -> [t9] group 4 -> GHI
+[收到] -> [ir] 4 (0xF708FF00)
+[收到] -> [t9] group 4 -> GHI
+[收到] -> [ir] BACKSPACE (0xBC43FF00)
+[收到] -> [back] pending group cancelled
+[收到] -> [ir] 8 (0xAD52FF00)
+[收到] -> [t9] group 8 -> TUV
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'T' -> "WAT"
+[收到] -> [ir] TEST (0xBB44FF00)
+[收到] -> [ir] TEST (0xBB44FF00)
+[收到] -> [ir] 0 (0xE916FF00)
+[收到] -> [t9] space
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] group 2 -> ABC
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'B' -> "WAT B"
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] group 3 -> DEF
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'E' -> "WAT BE"
+[收到] -> [ir] 6 (0xA55AFF00)
+[收到] -> [t9] group 6 -> MNO
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'N' -> "WAT BEN"
+[收到] -> [ir] 0 (0xE916FF00)
+[收到] -> [t9] space
+[收到] -> [ir] 5 (0xE31CFF00)
+[收到] -> [t9] group 5 -> JKL
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'J' -> "WAT BEN J"
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] group 3 -> DEF
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'E' -> "WAT BEN JE"
+[收到] -> [ir] PLAY (0xEA15FF00)
+[收到] -> [mqtt] tx ok: {"msg":"Zheng Xi: WAT BEN JE"}
+[收到] -> [send] {"msg":"Zheng Xi: WAT BEN JE"} (30 bytes)
+[收到] -> [mqtt] own echo ignored
+[收到] -> [ir] BACKSPACE (0xBC43FF00)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] BACKSPACE (0xBC43FF00)
+[收到] -> [chat] key ignored - press TEST to type
+[收到] -> [ir] TEST (0xBB44FF00)
+[收到] -> [ir] 4 (0xF708FF00)
+[收到] -> [t9] group 4 -> GHI
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'G' -> "G"
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] group 3 -> DEF
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'E' -> "GE"
+[收到] -> [ir] 5 (0xE31CFF00)
+[收到] -> [t9] group 5 -> JKL
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'K' -> "GEK"
+[收到] -> [ir] 0 (0xE916FF00)
+[收到] -> [t9] space
+[收到] -> [ir] 4 (0xF708FF00)
+[收到] -> [t9] group 4 -> GHI
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] committed 'I' -> "GEK I"
+[收到] -> [ir] 5 (0xE31CFF00)
+[收到] -> [t9] group 5 -> JKL
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'K' -> "GEK IK"
+[收到] -> [ir] 0 (0xE916FF00)
+[收到] -> [t9] space
+[收到] -> [ir] 4 (0xF708FF00)
+[收到] -> [t9] group 4 -> GHI
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'H' -> "GEK IK H"
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] group 3 -> DEF
+[收到] -> [ir] 6 (0xA55AFF00)
+[收到] -> [t9] group 6 -> MNO
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] committed 'O' -> "GEK IK HO"
+[收到] -> [ir] 6 (0xA55AFF00)
+[收到] -> [t9] group 6 -> MNO
+[收到] -> [ir] UNKNOWN (0x00000000)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] committed 'O' -> "GEK IK HOO"
+[收到] -> [ir] 4 (0xF708FF00)
+[收到] -> [t9] group 4 -> GHI
+[收到] -> [ir] BACKSPACE (0xBC43FF00)
+[收到] -> [back] pending group cancelled
+[收到] -> [ir] 7 (0xBD42FF00)
+[收到] -> [t9] group 7 -> PQRS
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] committed 'R' -> "GEK IK HOOR"
+[收到] -> [ir] 0 (0xE916FF00)
+[收到] -> [t9] space
+[收到] -> [ir] 5 (0xE31CFF00)
+[收到] -> [t9] group 5 -> JKL
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'J' -> "GEK IK HOOR J"
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] group 3 -> DEF
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'E' -> "GEK IK HOOR JE"
+[收到] -> [ir] PLAY (0xEA15FF00)
+[收到] -> [mqtt] tx ok: {"msg":"Zheng Xi: GEK IK HOOR JE"}
+[收到] -> [send] {"msg":"Zheng Xi: GEK IK HOOR JE"} (34 bytes)
+[收到] -> [mqtt] own echo ignored
+[收到] -> [ir] TEST (0xBB44FF00)
+[收到] -> [ir] 9 (0xB54AFF00)
+[收到] -> [t9] group 9 -> WXYZ
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'W' -> "W"
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] group 2 -> ABC
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'A' -> "WA"
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] group 2 -> ABC
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'A' -> "WAA"
+[收到] -> [ir] 7 (0xBD42FF00)
+[收到] -> [t9] group 7 -> PQRS
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] committed 'R' -> "WAAR"
+[收到] -> [ir] 0 (0xE916FF00)
+[收到] -> [t9] space
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] group 2 -> ABC
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'B' -> "WAAR B"
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] group 3 -> DEF
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'E' -> "WAAR BE"
+[收到] -> [ir] 6 (0xA55AFF00)
+[收到] -> [t9] group 6 -> MNO
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'N' -> "WAAR BEN"
+[收到] -> [ir] 5 (0xE31CFF00)
+[收到] -> [t9] group 5 -> JKL
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'J' -> "WAAR BENJ"
+[收到] -> [ir] BACKSPACE (0xBC43FF00)
+[收到] -> [back] deleted -> "WAAR BEN"
+[收到] -> [ir] 0 (0xE916FF00)
+[收到] -> [t9] space
+[收到] -> [ir] 5 (0xE31CFF00)
+[收到] -> [t9] group 5 -> JKL
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'J' -> "WAAR BEN J"
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] group 3 -> DEF
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] committed 'F' -> "WAAR BEN JF"
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] group 3 -> DEF
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'E' -> "WAAR BEN JFE"
+[收到] -> [ir] BACKSPACE (0xBC43FF00)
+[收到] -> [back] deleted -> "WAAR BEN JF"
+[收到] -> [ir] BACKSPACE (0xBC43FF00)
+[收到] -> [back] deleted -> "WAAR BEN J"
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] group 3 -> DEF
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'E' -> "WAAR BEN JE"
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] group 1 -> +-?,.=
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] committed '?' -> "WAAR BEN JE?"
+[收到] -> [ir] PLAY (0xEA15FF00)
+[收到] -> [mqtt] tx ok: {"msg":"Zheng Xi: WAAR BEN JE?"}
+[收到] -> [send] {"msg":"Zheng Xi: WAAR BEN JE?"} (32 bytes)
+[收到] -> [mqtt] own echo ignored
+[收到] -> [ir] TEST (0xBB44FF00)
+[收到] -> [ir] 4 (0xF708FF00)
+[收到] -> [t9] group 4 -> GHI
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'G' -> "G"
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] group 2 -> ABC
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'A' -> "GA"
+[收到] -> [ir] 0 (0xE916FF00)
+[收到] -> [t9] space
+[收到] -> [ir] 5 (0xE31CFF00)
+[收到] -> [t9] group 5 -> JKL
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'J' -> "GA J"
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] group 3 -> DEF
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'E' -> "GA JE"
+[收到] -> [ir] 0 (0xE916FF00)
+[收到] -> [t9] space
+[收到] -> [ir] 6 (0xA55AFF00)
+[收到] -> [t9] group 6 -> MNO
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [t9] committed 'N' -> "GA JE N"
+[收到] -> [ir] 6 (0xA55AFF00)
+[收到] -> [t9] group 6 -> MNO
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] committed 'O' -> "GA JE NO"
+[收到] -> [ir] 4 (0xF708FF00)
+[收到] -> [t9] group 4 -> GHI
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] committed 'G' -> "GA JE NOG"
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [t9] group 1 -> +-?,.=
+[收到] -> [ir] 3 (0xA15EFF00)
+[收到] -> [t9] committed '?' -> "GA JE NOG?"
+[收到] -> [ir] PLAY (0xEA15FF00)
+[收到] -> [mqtt] tx ok: {"msg":"Zheng Xi: GA JE NOG?"}
+[收到] -> [send] {"msg":"Zheng Xi: GA JE NOG?"} (30 bytes)
+[收到] -> [mqtt] own echo ignored
+[收到] -> [ir] TEST (0xBB44FF00)
+[收到] -> [ir] TEST (0xBB44FF00)
+[收到] -> [ir] TEST (0xBB44FF00)
+[收到] -> [mqtt] rx I am Zheng Rong Chen
+[收到] -> [ir] UNKNOWN (0xD8BC5549)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] UNKNOWN (0x003EDFC5)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] UNKNOWN (0xDE4AA78E)
+[收到] -> [ir] UNKNOWN unused in the T9 demo
+[收到] -> [ir] TEST (0xBB44FF00)
+[收到] -> [mqtt] rx I am Xiang Chen
+[收到] -> [mqtt] rx I am Wei Chen
+发送 ->

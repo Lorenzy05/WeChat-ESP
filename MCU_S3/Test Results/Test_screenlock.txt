@@ -1,0 +1,92 @@
+
+=== 可用串口 ===
+[1] COM8 - USB-Enhanced-SERIAL CH343 (COM8)
+
+选择 Pico 串口 (1-1) [默认 1]: 1
+正在连接 COM8...
+
+[系统] 监听线程已启动...
+[系统] 准备就绪。输入文字回车即可发送。输入 exit 退出。
+[收到] -> ESP-ROM:esp32s3-20210327
+[收到] -> Build:Mar 27 2021
+[收到] -> rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+[收到] -> SPIWP:0xee
+[收到] -> mode:DIO, clock div:1
+[收到] -> load:0x3fce3808,len:0x41c
+[收到] -> load:0x403c9700,len:0x9a8
+[收到] -> load:0x403cc700,len:0x28ac
+[收到] -> entry 0x403c98b8
+[收到] -> ========================================
+[收到] -> HomeBuddy - family group terminal
+[收到] -> ========================================
+[收到] -> [i2c] bus on SDA=15 SCL=16 @ 100000Hz
+[收到] -> [i2c] scanning 0x08..0x77 ...
+[收到] -> [i2c] device found at 0x3C
+[收到] -> [i2c] 1 device(s) found
+[收到] -> [oled] SSD1306 ready at 0x3C
+[收到] -> [store] ready: 4 records, 0 pending, next id 5
+[收到] -> [wifi] connecting to "KPN5950B6" ...
+[收到] -> [wifi] connected, IP=192.168.2.17 RSSI=-53 dBm
+[收到] -> [mqtt] broker broker.emqx.io:1883 topic "zheng_family_chat/all"
+[收到] -> [mqtt] connecting as hb-ZhengXi-C114 ...
+[收到] -> [mqtt] connected
+[收到] -> [mqtt] subscribed "zheng_family_chat/all"
+[收到] -> [ui] chat ready
+[收到] -> TEST : open the keypad (again = back to chat)
+[收到] -> 2-9  : start letter group (1 = symbols)
+[收到] -> 1-4  : pick letter inside the group
+[收到] -> 0    : space
+[收到] -> C    : clear all
+[收到] -> BKSP : cancel group / delete last letter
+[收到] -> PLAY : send and return to the chat screen
+[收到] -> [power] boot -> low-power lock screen
+[收到] -> [tft] screen blanked (backlight stays on)
+[收到] -> [power] low-power mode (SPI off, OLED compact)
+[收到] -> [ir] 4 (0xF708FF00)
+[收到] -> [lock] press POWER first
+[收到] -> [ir] 5 (0xE31CFF00)
+[收到] -> [lock] press POWER first
+[收到] -> [ir] PLAY (0xEA15FF00)
+[收到] -> [lock] press POWER first
+[收到] -> [ir] POWER (0xBA45FF00)
+[收到] -> [lock] armed
+[收到] -> [ir] 4 (0xF708FF00)
+[收到] -> [lock] digit 1/4
+[收到] -> [ir] 5 (0xE31CFF00)
+[收到] -> [lock] digit 2/4
+[收到] -> [ir] 6 (0xA55AFF00)
+[收到] -> [lock] digit 3/4
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [lock] digit 4/4
+[收到] -> [ir] PLAY (0xEA15FF00)
+[收到] -> [lock] wrong PIN
+[收到] -> [ir] PLAY (0xEA15FF00)
+[收到] -> [lock] wrong PIN
+[收到] -> [lock] prompt timed out
+[收到] -> [ir] POWER (0xBA45FF00)
+[收到] -> [lock] armed
+[收到] -> [ir] 4 (0xF708FF00)
+[收到] -> [lock] digit 1/4
+[收到] -> [ir] 5 (0xE31CFF00)
+[收到] -> [lock] digit 2/4
+[收到] -> [ir] 1 (0xF30CFF00)
+[收到] -> [lock] digit 3/4
+[收到] -> [ir] 2 (0xE718FF00)
+[收到] -> [lock] digit 4/4
+[收到] -> [ir] PLAY (0xEA15FF00)
+[收到] -> [lock] correct PIN
+[收到] -> [tft] wake
+[收到] -> [power] unlocked, full UI
+[收到] -> [ir] POWER (0xBA45FF00)
+[收到] -> [tft] screen blanked (backlight stays on)
+[收到] -> [power] low-power mode (SPI off, OLED compact)
+[收到] -> [mqtt] rx now esp32-s3 sleeped so i send hh
+[收到] -> [store] +id=5 in
+[收到] -> [sleep] message stored, unread=1
+[收到] -> [mqtt] rx now esp32-s3 sleeped so i send hh
+[收到] -> [store] +id=6 in
+[收到] -> [sleep] message stored, unread=2
+[收到] -> [mqtt] rx now esp32-s3 sleeped so i send hh
+[收到] -> [store] +id=7 in
+[收到] -> [sleep] message stored, unread=3
+发送 -> ^A
