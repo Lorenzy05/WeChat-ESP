@@ -85,7 +85,7 @@ Android/
 
 ## 与固件的关系
 
-- 话题、消息格式、发送者前缀完全一致，详见根目录 [README](../README.md)。
+- 话题、消息格式、发送者前缀完全一致，详见根目录 [中文 README](../README.zh-CN.md) / [English README](../README.md)。
 - App 过滤自己账号的回显消息（公共 broker 会把发布的消息回推给订阅者），本地发送的消息直接入列表。
 - 固件端收到 App 消息后蜂鸣器提示并显示气泡；App 端同理。
 
